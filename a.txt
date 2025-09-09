@@ -1,1 +1,4 @@
 init a file
+coucou
+also coucou here
+new line aaaa here
